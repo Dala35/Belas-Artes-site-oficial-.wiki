@@ -1,0 +1,1 @@
+# ![](echo "# Belas-Artes-site-oficial-" >> README.md  git init  git add README.md  git commit -m "primeiro commit"  git branch -M main  git remote add origin https://github.com/Dala35/Belas-Artes-site-oficial-.git  git push -u origin main)Welcome to the Belas-Artes-site-oficial- wiki!
